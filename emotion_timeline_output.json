@@ -1,0 +1,2456 @@
+{
+  "source": "p6_emotion_timeline",
+  "video": "video_sample/1.mp4",
+  "duration_sec": 22.72,
+  "fps_analyzed": 8,
+  "dominant_emotion": "neutral",
+  "emotion_time_pct": {
+    "angry": 6.3,
+    "disgust": 0.0,
+    "fear": 5.3,
+    "happy": 5.8,
+    "neutral": 67.4,
+    "sad": 14.7,
+    "surprise": 0.5
+  },
+  "suppression_score": 25,
+  "emotional_range_score": 100,
+  "micro_expressions": [
+    {
+      "type": "micro_expression",
+      "emotion": "fear",
+      "probability": 55.85,
+      "timestamp_sec": 1.8,
+      "duration_sec": 0.125,
+      "preceding_emotion": "neutral",
+      "following_emotion": "neutral"
+    },
+    {
+      "type": "micro_expression",
+      "emotion": "sad",
+      "probability": 43.21,
+      "timestamp_sec": 3.72,
+      "duration_sec": 0.125,
+      "preceding_emotion": "neutral",
+      "following_emotion": "neutral"
+    },
+    {
+      "type": "micro_expression",
+      "emotion": "sad",
+      "probability": 50.19,
+      "timestamp_sec": 4.92,
+      "duration_sec": 0.125,
+      "preceding_emotion": "neutral",
+      "following_emotion": "neutral"
+    },
+    {
+      "type": "micro_expression",
+      "emotion": "sad",
+      "probability": 47.09,
+      "timestamp_sec": 5.16,
+      "duration_sec": 0.245,
+      "preceding_emotion": "neutral",
+      "following_emotion": "neutral"
+    },
+    {
+      "type": "micro_expression",
+      "emotion": "happy",
+      "probability": 80.89,
+      "timestamp_sec": 6.36,
+      "duration_sec": 0.125,
+      "preceding_emotion": "neutral",
+      "following_emotion": "neutral"
+    },
+    {
+      "type": "micro_expression",
+      "emotion": "happy",
+      "probability": 85.54,
+      "timestamp_sec": 6.6,
+      "duration_sec": 0.245,
+      "preceding_emotion": "neutral",
+      "following_emotion": "neutral"
+    },
+    {
+      "type": "micro_expression",
+      "emotion": "happy",
+      "probability": 91.68,
+      "timestamp_sec": 7.92,
+      "duration_sec": 0.365,
+      "preceding_emotion": "neutral",
+      "following_emotion": "neutral"
+    },
+    {
+      "type": "micro_expression",
+      "emotion": "happy",
+      "probability": 59.76,
+      "timestamp_sec": 11.52,
+      "duration_sec": 0.125,
+      "preceding_emotion": "neutral",
+      "following_emotion": "neutral"
+    },
+    {
+      "type": "micro_expression",
+      "emotion": "sad",
+      "probability": 60.54,
+      "timestamp_sec": 12.36,
+      "duration_sec": 0.125,
+      "preceding_emotion": "neutral",
+      "following_emotion": "neutral"
+    },
+    {
+      "type": "micro_expression",
+      "emotion": "sad",
+      "probability": 52.26,
+      "timestamp_sec": 15.12,
+      "duration_sec": 0.125,
+      "preceding_emotion": "neutral",
+      "following_emotion": "neutral"
+    },
+    {
+      "type": "micro_expression",
+      "emotion": "sad",
+      "probability": 82.91,
+      "timestamp_sec": 15.36,
+      "duration_sec": 0.125,
+      "preceding_emotion": "neutral",
+      "following_emotion": "neutral"
+    },
+    {
+      "type": "micro_expression",
+      "emotion": "sad",
+      "probability": 52.35,
+      "timestamp_sec": 15.72,
+      "duration_sec": 0.125,
+      "preceding_emotion": "neutral",
+      "following_emotion": "neutral"
+    },
+    {
+      "type": "micro_expression",
+      "emotion": "sad",
+      "probability": 77.05,
+      "timestamp_sec": 15.96,
+      "duration_sec": 0.245,
+      "preceding_emotion": "neutral",
+      "following_emotion": "neutral"
+    },
+    {
+      "type": "micro_expression",
+      "emotion": "sad",
+      "probability": 55.5,
+      "timestamp_sec": 18.36,
+      "duration_sec": 0.125,
+      "preceding_emotion": "neutral",
+      "following_emotion": "neutral"
+    },
+    {
+      "type": "micro_expression",
+      "emotion": "fear",
+      "probability": 81.52,
+      "timestamp_sec": 19.56,
+      "duration_sec": 0.125,
+      "preceding_emotion": "neutral",
+      "following_emotion": "neutral"
+    },
+    {
+      "type": "micro_expression",
+      "emotion": "fear",
+      "probability": 93.63,
+      "timestamp_sec": 19.8,
+      "duration_sec": 0.125,
+      "preceding_emotion": "neutral",
+      "following_emotion": "neutral"
+    },
+    {
+      "type": "micro_expression",
+      "emotion": "fear",
+      "probability": 61.51,
+      "timestamp_sec": 21.24,
+      "duration_sec": 0.125,
+      "preceding_emotion": "neutral",
+      "following_emotion": "neutral"
+    }
+  ],
+  "transitions": [],
+  "frame_series": [
+    {
+      "t": 0.0,
+      "emotions": {
+        "angry": 7.34,
+        "disgust": 0.0,
+        "fear": 4.18,
+        "happy": 0.01,
+        "neutral": 51.91,
+        "sad": 36.56,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 0.12,
+      "emotions": {
+        "angry": 2.46,
+        "disgust": 0.0,
+        "fear": 11.52,
+        "happy": 7.46,
+        "neutral": 54.55,
+        "sad": 18.95,
+        "surprise": 5.04
+      }
+    },
+    {
+      "t": 0.24,
+      "emotions": {
+        "angry": 7.68,
+        "disgust": 0.0,
+        "fear": 1.06,
+        "happy": 0.02,
+        "neutral": 51.92,
+        "sad": 39.31,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 0.36,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 43.15,
+        "happy": 0.01,
+        "neutral": 5.25,
+        "sad": 51.59,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 0.48,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 8.2,
+        "happy": 0.0,
+        "neutral": 0.14,
+        "sad": 91.66,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 0.6,
+      "emotions": {
+        "angry": 94.9,
+        "disgust": 0.0,
+        "fear": 3.61,
+        "happy": 0.0,
+        "neutral": 0.04,
+        "sad": 1.45,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 0.72,
+      "emotions": {
+        "angry": 1.21,
+        "disgust": 0.0,
+        "fear": 0.48,
+        "happy": 0.0,
+        "neutral": 76.04,
+        "sad": 22.26,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 0.84,
+      "emotions": {
+        "angry": 0.56,
+        "disgust": 0.0,
+        "fear": 0.37,
+        "happy": 0.01,
+        "neutral": 86.42,
+        "sad": 12.65,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 0.96,
+      "emotions": {
+        "angry": 33.46,
+        "disgust": 24.14,
+        "fear": 8.85,
+        "happy": 0.69,
+        "neutral": 13.11,
+        "sad": 19.53,
+        "surprise": 0.22
+      }
+    },
+    {
+      "t": 1.08,
+      "emotions": {
+        "angry": 4.06,
+        "disgust": 1.62,
+        "fear": 2.43,
+        "happy": 1.2,
+        "neutral": 62.39,
+        "sad": 28.24,
+        "surprise": 0.05
+      }
+    },
+    {
+      "t": 1.2,
+      "emotions": {
+        "angry": 2.14,
+        "disgust": 0.0,
+        "fear": 7.87,
+        "happy": 1.09,
+        "neutral": 68.98,
+        "sad": 19.86,
+        "surprise": 0.05
+      }
+    },
+    {
+      "t": 1.32,
+      "emotions": {
+        "angry": 10.17,
+        "disgust": 0.01,
+        "fear": 3.5,
+        "happy": 0.7,
+        "neutral": 50.4,
+        "sad": 35.16,
+        "surprise": 0.05
+      }
+    },
+    {
+      "t": 1.44,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 21.95,
+        "happy": 0.01,
+        "neutral": 0.49,
+        "sad": 77.55,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 1.56,
+      "emotions": {
+        "angry": 9.98,
+        "disgust": 0.0,
+        "fear": 14.87,
+        "happy": 0.1,
+        "neutral": 48.79,
+        "sad": 26.16,
+        "surprise": 0.09
+      }
+    },
+    {
+      "t": 1.68,
+      "emotions": {
+        "angry": 4.39,
+        "disgust": 0.08,
+        "fear": 8.25,
+        "happy": 4.02,
+        "neutral": 78.08,
+        "sad": 4.77,
+        "surprise": 0.42
+      }
+    },
+    {
+      "t": 1.8,
+      "emotions": {
+        "angry": 1.53,
+        "disgust": 0.0,
+        "fear": 55.85,
+        "happy": 0.01,
+        "neutral": 30.79,
+        "sad": 11.81,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 1.92,
+      "emotions": {
+        "angry": 0.05,
+        "disgust": 0.0,
+        "fear": 20.89,
+        "happy": 0.13,
+        "neutral": 77.56,
+        "sad": 1.25,
+        "surprise": 0.12
+      }
+    },
+    {
+      "t": 2.04,
+      "emotions": {
+        "angry": 1.38,
+        "disgust": 0.02,
+        "fear": 32.3,
+        "happy": 1.24,
+        "neutral": 57.81,
+        "sad": 6.09,
+        "surprise": 1.16
+      }
+    },
+    {
+      "t": 2.16,
+      "emotions": {
+        "angry": 0.32,
+        "disgust": 0.0,
+        "fear": 1.93,
+        "happy": 0.39,
+        "neutral": 92.47,
+        "sad": 4.88,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 2.28,
+      "emotions": {
+        "angry": 2.1,
+        "disgust": 0.0,
+        "fear": 3.11,
+        "happy": 0.16,
+        "neutral": 81.87,
+        "sad": 12.75,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 2.4,
+      "emotions": {
+        "angry": 3.42,
+        "disgust": 0.07,
+        "fear": 3.94,
+        "happy": 0.42,
+        "neutral": 69.91,
+        "sad": 22.1,
+        "surprise": 0.14
+      }
+    },
+    {
+      "t": 2.52,
+      "emotions": {
+        "angry": 0.1,
+        "disgust": 0.0,
+        "fear": 1.76,
+        "happy": 0.24,
+        "neutral": 92.62,
+        "sad": 5.26,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 2.64,
+      "emotions": {
+        "angry": 6.15,
+        "disgust": 0.1,
+        "fear": 26.0,
+        "happy": 1.23,
+        "neutral": 52.57,
+        "sad": 13.85,
+        "surprise": 0.1
+      }
+    },
+    {
+      "t": 2.76,
+      "emotions": {
+        "angry": 0.08,
+        "disgust": 0.0,
+        "fear": 5.43,
+        "happy": 2.99,
+        "neutral": 68.01,
+        "sad": 22.27,
+        "surprise": 1.21
+      }
+    },
+    {
+      "t": 2.88,
+      "emotions": {
+        "angry": 4.03,
+        "disgust": 0.0,
+        "fear": 1.29,
+        "happy": 1.44,
+        "neutral": 63.31,
+        "sad": 29.88,
+        "surprise": 0.05
+      }
+    },
+    {
+      "t": 3.0,
+      "emotions": {
+        "angry": 2.01,
+        "disgust": 0.01,
+        "fear": 3.06,
+        "happy": 0.37,
+        "neutral": 77.52,
+        "sad": 17.03,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 3.12,
+      "emotions": {
+        "angry": 7.15,
+        "disgust": 0.22,
+        "fear": 11.62,
+        "happy": 0.39,
+        "neutral": 32.45,
+        "sad": 47.97,
+        "surprise": 0.2
+      }
+    },
+    {
+      "t": 3.24,
+      "emotions": {
+        "angry": 18.18,
+        "disgust": 0.03,
+        "fear": 28.35,
+        "happy": 0.03,
+        "neutral": 20.22,
+        "sad": 33.15,
+        "surprise": 0.04
+      }
+    },
+    {
+      "t": 3.36,
+      "emotions": {
+        "angry": 34.76,
+        "disgust": 0.08,
+        "fear": 28.11,
+        "happy": 0.01,
+        "neutral": 15.02,
+        "sad": 21.92,
+        "surprise": 0.09
+      }
+    },
+    {
+      "t": 3.48,
+      "emotions": {
+        "angry": 19.03,
+        "disgust": 0.0,
+        "fear": 15.27,
+        "happy": 0.0,
+        "neutral": 38.09,
+        "sad": 27.5,
+        "surprise": 0.11
+      }
+    },
+    {
+      "t": 3.6,
+      "emotions": {
+        "angry": 0.62,
+        "disgust": 0.0,
+        "fear": 6.81,
+        "happy": 0.09,
+        "neutral": 90.23,
+        "sad": 0.92,
+        "surprise": 1.32
+      }
+    },
+    {
+      "t": 3.72,
+      "emotions": {
+        "angry": 17.5,
+        "disgust": 0.03,
+        "fear": 8.04,
+        "happy": 0.04,
+        "neutral": 31.11,
+        "sad": 43.21,
+        "surprise": 0.07
+      }
+    },
+    {
+      "t": 3.84,
+      "emotions": {
+        "angry": 3.59,
+        "disgust": 0.0,
+        "fear": 15.27,
+        "happy": 0.01,
+        "neutral": 71.14,
+        "sad": 9.98,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 3.96,
+      "emotions": {
+        "angry": 0.01,
+        "disgust": 0.0,
+        "fear": 8.67,
+        "happy": 0.12,
+        "neutral": 0.42,
+        "sad": 90.78,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 4.08,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 73.4,
+        "happy": 0.13,
+        "neutral": 1.93,
+        "sad": 24.53,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 4.2,
+      "emotions": {
+        "angry": 1.72,
+        "disgust": 0.0,
+        "fear": 10.33,
+        "happy": 6.8,
+        "neutral": 74.33,
+        "sad": 5.25,
+        "surprise": 1.56
+      }
+    },
+    {
+      "t": 4.32,
+      "emotions": {
+        "angry": 0.18,
+        "disgust": 0.0,
+        "fear": 0.34,
+        "happy": 0.0,
+        "neutral": 93.56,
+        "sad": 5.91,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 4.44,
+      "emotions": {
+        "angry": 0.44,
+        "disgust": 0.0,
+        "fear": 0.27,
+        "happy": 0.4,
+        "neutral": 92.07,
+        "sad": 6.8,
+        "surprise": 0.03
+      }
+    },
+    {
+      "t": 4.56,
+      "emotions": {
+        "angry": 0.48,
+        "disgust": 0.0,
+        "fear": 0.54,
+        "happy": 0.28,
+        "neutral": 86.37,
+        "sad": 12.32,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 4.68,
+      "emotions": {
+        "angry": 0.21,
+        "disgust": 0.0,
+        "fear": 0.15,
+        "happy": 0.12,
+        "neutral": 92.54,
+        "sad": 6.95,
+        "surprise": 0.02
+      }
+    },
+    {
+      "t": 4.8,
+      "emotions": {
+        "angry": 0.1,
+        "disgust": 0.0,
+        "fear": 0.04,
+        "happy": 0.07,
+        "neutral": 96.46,
+        "sad": 3.33,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 4.92,
+      "emotions": {
+        "angry": 0.51,
+        "disgust": 0.0,
+        "fear": 4.09,
+        "happy": 0.32,
+        "neutral": 44.89,
+        "sad": 50.19,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 5.04,
+      "emotions": {
+        "angry": 2.27,
+        "disgust": 0.0,
+        "fear": 3.02,
+        "happy": 0.06,
+        "neutral": 68.56,
+        "sad": 26.09,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 5.16,
+      "emotions": {
+        "angry": 1.38,
+        "disgust": 0.02,
+        "fear": 6.84,
+        "happy": 0.02,
+        "neutral": 44.66,
+        "sad": 47.09,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 5.28,
+      "emotions": {
+        "angry": 0.41,
+        "disgust": 0.0,
+        "fear": 0.34,
+        "happy": 0.0,
+        "neutral": 22.79,
+        "sad": 76.46,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 5.4,
+      "emotions": {
+        "angry": 0.09,
+        "disgust": 0.0,
+        "fear": 0.71,
+        "happy": 0.01,
+        "neutral": 69.17,
+        "sad": 30.01,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 5.52,
+      "emotions": {
+        "angry": 2.01,
+        "disgust": 0.0,
+        "fear": 0.38,
+        "happy": 0.36,
+        "neutral": 89.25,
+        "sad": 7.99,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 5.64,
+      "emotions": {
+        "angry": 0.12,
+        "disgust": 0.0,
+        "fear": 0.38,
+        "happy": 0.49,
+        "neutral": 96.81,
+        "sad": 2.17,
+        "surprise": 0.03
+      }
+    },
+    {
+      "t": 5.76,
+      "emotions": {
+        "angry": 0.09,
+        "disgust": 0.0,
+        "fear": 0.17,
+        "happy": 0.24,
+        "neutral": 97.94,
+        "sad": 1.55,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 5.88,
+      "emotions": {
+        "angry": 2.49,
+        "disgust": 0.0,
+        "fear": 1.07,
+        "happy": 0.18,
+        "neutral": 83.0,
+        "sad": 13.22,
+        "surprise": 0.04
+      }
+    },
+    {
+      "t": 6.0,
+      "emotions": {
+        "angry": 0.24,
+        "disgust": 0.0,
+        "fear": 1.04,
+        "happy": 0.23,
+        "neutral": 79.7,
+        "sad": 18.75,
+        "surprise": 0.04
+      }
+    },
+    {
+      "t": 6.12,
+      "emotions": {
+        "angry": 0.02,
+        "disgust": 0.0,
+        "fear": 0.09,
+        "happy": 0.09,
+        "neutral": 97.34,
+        "sad": 2.43,
+        "surprise": 0.04
+      }
+    },
+    {
+      "t": 6.24,
+      "emotions": {
+        "angry": 0.16,
+        "disgust": 0.0,
+        "fear": 0.18,
+        "happy": 0.75,
+        "neutral": 95.7,
+        "sad": 3.16,
+        "surprise": 0.05
+      }
+    },
+    {
+      "t": 6.36,
+      "emotions": {
+        "angry": 0.01,
+        "disgust": 0.0,
+        "fear": 0.01,
+        "happy": 80.89,
+        "neutral": 18.89,
+        "sad": 0.2,
+        "surprise": 0.02
+      }
+    },
+    {
+      "t": 6.48,
+      "emotions": {
+        "angry": 0.7,
+        "disgust": 0.02,
+        "fear": 2.98,
+        "happy": 27.02,
+        "neutral": 60.53,
+        "sad": 2.16,
+        "surprise": 6.59
+      }
+    },
+    {
+      "t": 6.6,
+      "emotions": {
+        "angry": 0.04,
+        "disgust": 0.0,
+        "fear": 0.03,
+        "happy": 85.54,
+        "neutral": 12.16,
+        "sad": 0.09,
+        "surprise": 2.14
+      }
+    },
+    {
+      "t": 6.72,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 0.0,
+        "happy": 98.64,
+        "neutral": 1.17,
+        "sad": 0.01,
+        "surprise": 0.19
+      }
+    },
+    {
+      "t": 6.84,
+      "emotions": {
+        "angry": 0.2,
+        "disgust": 0.01,
+        "fear": 0.19,
+        "happy": 6.42,
+        "neutral": 86.87,
+        "sad": 6.25,
+        "surprise": 0.07
+      }
+    },
+    {
+      "t": 6.96,
+      "emotions": {
+        "angry": 1.85,
+        "disgust": 0.0,
+        "fear": 3.5,
+        "happy": 0.28,
+        "neutral": 85.45,
+        "sad": 8.74,
+        "surprise": 0.19
+      }
+    },
+    {
+      "t": 7.08,
+      "emotions": {
+        "angry": 0.04,
+        "disgust": 0.0,
+        "fear": 65.1,
+        "happy": 0.09,
+        "neutral": 0.27,
+        "sad": 34.5,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 7.2,
+      "emotions": {
+        "angry": 0.03,
+        "disgust": 0.0,
+        "fear": 72.41,
+        "happy": 0.01,
+        "neutral": 0.03,
+        "sad": 27.51,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 7.32,
+      "emotions": {
+        "angry": 22.8,
+        "disgust": 0.16,
+        "fear": 16.33,
+        "happy": 0.1,
+        "neutral": 34.06,
+        "sad": 26.5,
+        "surprise": 0.06
+      }
+    },
+    {
+      "t": 7.44,
+      "emotions": {
+        "angry": 10.69,
+        "disgust": 0.2,
+        "fear": 1.98,
+        "happy": 0.21,
+        "neutral": 54.0,
+        "sad": 32.91,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 7.56,
+      "emotions": {
+        "angry": 1.96,
+        "disgust": 0.0,
+        "fear": 0.55,
+        "happy": 0.1,
+        "neutral": 79.53,
+        "sad": 17.85,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 7.68,
+      "emotions": {
+        "angry": 1.59,
+        "disgust": 0.03,
+        "fear": 3.57,
+        "happy": 1.72,
+        "neutral": 75.12,
+        "sad": 17.87,
+        "surprise": 0.1
+      }
+    },
+    {
+      "t": 7.8,
+      "emotions": {
+        "angry": 0.24,
+        "disgust": 0.0,
+        "fear": 0.81,
+        "happy": 1.3,
+        "neutral": 84.17,
+        "sad": 13.31,
+        "surprise": 0.17
+      }
+    },
+    {
+      "t": 7.92,
+      "emotions": {
+        "angry": 0.01,
+        "disgust": 0.0,
+        "fear": 0.0,
+        "happy": 91.68,
+        "neutral": 7.17,
+        "sad": 0.04,
+        "surprise": 1.09
+      }
+    },
+    {
+      "t": 8.04,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 0.0,
+        "happy": 94.51,
+        "neutral": 5.48,
+        "sad": 0.0,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 8.16,
+      "emotions": {
+        "angry": 0.43,
+        "disgust": 0.0,
+        "fear": 0.0,
+        "happy": 88.82,
+        "neutral": 10.44,
+        "sad": 0.23,
+        "surprise": 0.08
+      }
+    },
+    {
+      "t": 8.28,
+      "emotions": {
+        "angry": 6.71,
+        "disgust": 0.0,
+        "fear": 0.31,
+        "happy": 7.69,
+        "neutral": 79.47,
+        "sad": 5.55,
+        "surprise": 0.26
+      }
+    },
+    {
+      "t": 8.4,
+      "emotions": {
+        "angry": 1.98,
+        "disgust": 0.0,
+        "fear": 0.69,
+        "happy": 0.66,
+        "neutral": 94.78,
+        "sad": 1.73,
+        "surprise": 0.15
+      }
+    },
+    {
+      "t": 8.52,
+      "emotions": {
+        "angry": 0.47,
+        "disgust": 0.0,
+        "fear": 0.35,
+        "happy": 0.03,
+        "neutral": 95.77,
+        "sad": 3.37,
+        "surprise": 0.02
+      }
+    },
+    {
+      "t": 8.64,
+      "emotions": {
+        "angry": 0.84,
+        "disgust": 0.0,
+        "fear": 2.06,
+        "happy": 1.58,
+        "neutral": 92.27,
+        "sad": 0.56,
+        "surprise": 2.69
+      }
+    },
+    {
+      "t": 8.76,
+      "emotions": {
+        "angry": 3.88,
+        "disgust": 0.0,
+        "fear": 0.88,
+        "happy": 0.13,
+        "neutral": 89.01,
+        "sad": 6.1,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 8.88,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 96.03,
+        "happy": 3.8,
+        "neutral": 0.0,
+        "sad": 0.16,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 9.0,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 91.05,
+        "happy": 0.0,
+        "neutral": 0.0,
+        "sad": 0.0,
+        "surprise": 8.95
+      }
+    },
+    {
+      "t": 9.12,
+      "emotions": {
+        "angry": 1.3,
+        "disgust": 0.0,
+        "fear": 9.15,
+        "happy": 0.0,
+        "neutral": 47.48,
+        "sad": 42.06,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 9.24,
+      "emotions": {
+        "angry": 0.36,
+        "disgust": 0.0,
+        "fear": 3.47,
+        "happy": 0.0,
+        "neutral": 92.18,
+        "sad": 3.99,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 9.36,
+      "emotions": {
+        "angry": 3.93,
+        "disgust": 0.0,
+        "fear": 12.83,
+        "happy": 0.02,
+        "neutral": 22.98,
+        "sad": 60.24,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 9.48,
+      "emotions": {
+        "angry": 0.23,
+        "disgust": 0.0,
+        "fear": 6.78,
+        "happy": 0.0,
+        "neutral": 1.54,
+        "sad": 91.45,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 9.6,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 63.62,
+        "happy": 0.0,
+        "neutral": 0.03,
+        "sad": 36.35,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 9.72,
+      "emotions": {
+        "angry": 0.1,
+        "disgust": 0.0,
+        "fear": 27.44,
+        "happy": 0.0,
+        "neutral": 4.6,
+        "sad": 67.86,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 9.84,
+      "emotions": {
+        "angry": 5.24,
+        "disgust": 0.0,
+        "fear": 14.76,
+        "happy": 0.02,
+        "neutral": 64.67,
+        "sad": 14.68,
+        "surprise": 0.63
+      }
+    },
+    {
+      "t": 9.96,
+      "emotions": {
+        "angry": 0.21,
+        "disgust": 0.0,
+        "fear": 2.55,
+        "happy": 1.18,
+        "neutral": 94.18,
+        "sad": 1.44,
+        "surprise": 0.44
+      }
+    },
+    {
+      "t": 10.08,
+      "emotions": {
+        "angry": 4.46,
+        "disgust": 0.0,
+        "fear": 2.49,
+        "happy": 0.01,
+        "neutral": 74.23,
+        "sad": 18.81,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 10.2,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 4.05,
+        "happy": 0.01,
+        "neutral": 0.28,
+        "sad": 95.66,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 10.32,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 8.61,
+        "happy": 0.0,
+        "neutral": 0.3,
+        "sad": 91.09,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 10.44,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 12.19,
+        "happy": 0.07,
+        "neutral": 49.25,
+        "sad": 38.49,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 10.56,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 1.47,
+        "happy": 0.0,
+        "neutral": 2.98,
+        "sad": 95.55,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 10.68,
+      "emotions": {
+        "angry": 0.3,
+        "disgust": 0.0,
+        "fear": 0.79,
+        "happy": 0.09,
+        "neutral": 67.13,
+        "sad": 31.69,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 10.8,
+      "emotions": {
+        "angry": 0.69,
+        "disgust": 0.0,
+        "fear": 0.34,
+        "happy": 0.04,
+        "neutral": 92.47,
+        "sad": 6.45,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 10.92,
+      "emotions": {
+        "angry": 0.07,
+        "disgust": 0.0,
+        "fear": 0.3,
+        "happy": 2.23,
+        "neutral": 96.33,
+        "sad": 1.03,
+        "surprise": 0.05
+      }
+    },
+    {
+      "t": 11.04,
+      "emotions": {
+        "angry": 0.04,
+        "disgust": 0.0,
+        "fear": 0.16,
+        "happy": 2.48,
+        "neutral": 96.54,
+        "sad": 0.75,
+        "surprise": 0.03
+      }
+    },
+    {
+      "t": 11.16,
+      "emotions": {
+        "angry": 0.25,
+        "disgust": 0.0,
+        "fear": 0.27,
+        "happy": 0.77,
+        "neutral": 95.74,
+        "sad": 2.87,
+        "surprise": 0.1
+      }
+    },
+    {
+      "t": 11.28,
+      "emotions": {
+        "angry": 0.13,
+        "disgust": 0.0,
+        "fear": 2.25,
+        "happy": 16.35,
+        "neutral": 79.35,
+        "sad": 1.51,
+        "surprise": 0.41
+      }
+    },
+    {
+      "t": 11.4,
+      "emotions": {
+        "angry": 0.2,
+        "disgust": 0.0,
+        "fear": 0.7,
+        "happy": 12.03,
+        "neutral": 83.92,
+        "sad": 2.08,
+        "surprise": 1.06
+      }
+    },
+    {
+      "t": 11.52,
+      "emotions": {
+        "angry": 0.01,
+        "disgust": 0.0,
+        "fear": 0.57,
+        "happy": 59.76,
+        "neutral": 38.11,
+        "sad": 0.34,
+        "surprise": 1.22
+      }
+    },
+    {
+      "t": 11.64,
+      "emotions": {
+        "angry": 2.76,
+        "disgust": 0.15,
+        "fear": 11.38,
+        "happy": 16.26,
+        "neutral": 60.01,
+        "sad": 9.19,
+        "surprise": 0.26
+      }
+    },
+    {
+      "t": 11.76,
+      "emotions": {
+        "angry": 28.26,
+        "disgust": 0.54,
+        "fear": 1.27,
+        "happy": 36.69,
+        "neutral": 26.4,
+        "sad": 6.36,
+        "surprise": 0.48
+      }
+    },
+    {
+      "t": 11.88,
+      "emotions": {
+        "angry": 36.2,
+        "disgust": 2.11,
+        "fear": 1.87,
+        "happy": 21.2,
+        "neutral": 19.59,
+        "sad": 18.53,
+        "surprise": 0.5
+      }
+    },
+    {
+      "t": 12.0,
+      "emotions": {
+        "angry": 16.42,
+        "disgust": 0.44,
+        "fear": 1.1,
+        "happy": 3.85,
+        "neutral": 51.67,
+        "sad": 26.43,
+        "surprise": 0.09
+      }
+    },
+    {
+      "t": 12.12,
+      "emotions": {
+        "angry": 1.54,
+        "disgust": 0.0,
+        "fear": 1.14,
+        "happy": 0.13,
+        "neutral": 80.65,
+        "sad": 16.52,
+        "surprise": 0.02
+      }
+    },
+    {
+      "t": 12.24,
+      "emotions": {
+        "angry": 1.33,
+        "disgust": 0.0,
+        "fear": 1.6,
+        "happy": 0.02,
+        "neutral": 71.02,
+        "sad": 26.03,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 12.36,
+      "emotions": {
+        "angry": 1.48,
+        "disgust": 0.0,
+        "fear": 7.0,
+        "happy": 0.07,
+        "neutral": 30.88,
+        "sad": 60.54,
+        "surprise": 0.03
+      }
+    },
+    {
+      "t": 12.48,
+      "emotions": {
+        "angry": 0.38,
+        "disgust": 0.0,
+        "fear": 29.19,
+        "happy": 0.21,
+        "neutral": 69.43,
+        "sad": 0.56,
+        "surprise": 0.23
+      }
+    },
+    {
+      "t": 12.6,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 5.14,
+        "happy": 64.36,
+        "neutral": 16.35,
+        "sad": 0.01,
+        "surprise": 14.14
+      }
+    },
+    {
+      "t": 12.72,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 0.01,
+        "happy": 99.74,
+        "neutral": 0.24,
+        "sad": 0.0,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 12.84,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 0.06,
+        "happy": 99.19,
+        "neutral": 0.63,
+        "sad": 0.01,
+        "surprise": 0.11
+      }
+    },
+    {
+      "t": 12.96,
+      "emotions": {
+        "angry": 4.03,
+        "disgust": 0.0,
+        "fear": 0.6,
+        "happy": 0.0,
+        "neutral": 0.02,
+        "sad": 95.35,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 13.08,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 0.67,
+        "happy": 0.0,
+        "neutral": 0.43,
+        "sad": 98.91,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 13.2,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 1.18,
+        "happy": 0.0,
+        "neutral": 0.58,
+        "sad": 98.23,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 13.32,
+      "emotions": {
+        "angry": 12.35,
+        "disgust": 0.17,
+        "fear": 34.4,
+        "happy": 0.34,
+        "neutral": 45.79,
+        "sad": 6.39,
+        "surprise": 0.56
+      }
+    },
+    {
+      "t": 13.44,
+      "emotions": {
+        "angry": 21.79,
+        "disgust": 0.0,
+        "fear": 2.82,
+        "happy": 0.01,
+        "neutral": 67.2,
+        "sad": 8.16,
+        "surprise": 0.02
+      }
+    },
+    {
+      "t": 13.56,
+      "emotions": {
+        "angry": 10.39,
+        "disgust": 0.0,
+        "fear": 11.26,
+        "happy": 0.08,
+        "neutral": 73.33,
+        "sad": 4.9,
+        "surprise": 0.04
+      }
+    },
+    {
+      "t": 13.68,
+      "emotions": {
+        "angry": 5.17,
+        "disgust": 0.01,
+        "fear": 19.26,
+        "happy": 0.35,
+        "neutral": 70.45,
+        "sad": 4.62,
+        "surprise": 0.14
+      }
+    },
+    {
+      "t": 13.8,
+      "emotions": {
+        "angry": 45.91,
+        "disgust": 0.01,
+        "fear": 3.28,
+        "happy": 0.17,
+        "neutral": 37.54,
+        "sad": 13.01,
+        "surprise": 0.08
+      }
+    },
+    {
+      "t": 13.92,
+      "emotions": {
+        "angry": 51.46,
+        "disgust": 0.04,
+        "fear": 6.32,
+        "happy": 0.3,
+        "neutral": 34.62,
+        "sad": 5.74,
+        "surprise": 1.52
+      }
+    },
+    {
+      "t": 14.04,
+      "emotions": {
+        "angry": 26.22,
+        "disgust": 0.07,
+        "fear": 7.39,
+        "happy": 1.17,
+        "neutral": 48.66,
+        "sad": 16.02,
+        "surprise": 0.48
+      }
+    },
+    {
+      "t": 14.16,
+      "emotions": {
+        "angry": 43.96,
+        "disgust": 0.01,
+        "fear": 3.12,
+        "happy": 0.06,
+        "neutral": 28.3,
+        "sad": 24.45,
+        "surprise": 0.09
+      }
+    },
+    {
+      "t": 14.28,
+      "emotions": {
+        "angry": 2.99,
+        "disgust": 0.0,
+        "fear": 2.94,
+        "happy": 0.32,
+        "neutral": 91.62,
+        "sad": 2.02,
+        "surprise": 0.1
+      }
+    },
+    {
+      "t": 14.4,
+      "emotions": {
+        "angry": 0.29,
+        "disgust": 0.0,
+        "fear": 1.05,
+        "happy": 0.31,
+        "neutral": 97.59,
+        "sad": 0.17,
+        "surprise": 0.59
+      }
+    },
+    {
+      "t": 14.52,
+      "emotions": {
+        "angry": 13.0,
+        "disgust": 0.0,
+        "fear": 9.58,
+        "happy": 0.01,
+        "neutral": 73.41,
+        "sad": 2.73,
+        "surprise": 1.26
+      }
+    },
+    {
+      "t": 14.64,
+      "emotions": {
+        "angry": 18.29,
+        "disgust": 0.0,
+        "fear": 3.8,
+        "happy": 0.07,
+        "neutral": 46.37,
+        "sad": 31.42,
+        "surprise": 0.04
+      }
+    },
+    {
+      "t": 14.76,
+      "emotions": {
+        "angry": 13.66,
+        "disgust": 0.0,
+        "fear": 3.3,
+        "happy": 0.02,
+        "neutral": 71.9,
+        "sad": 10.93,
+        "surprise": 0.18
+      }
+    },
+    {
+      "t": 14.88,
+      "emotions": {
+        "angry": 29.48,
+        "disgust": 0.13,
+        "fear": 6.85,
+        "happy": 0.2,
+        "neutral": 55.45,
+        "sad": 6.66,
+        "surprise": 1.23
+      }
+    },
+    {
+      "t": 15.0,
+      "emotions": {
+        "angry": 22.68,
+        "disgust": 0.14,
+        "fear": 8.25,
+        "happy": 0.42,
+        "neutral": 54.87,
+        "sad": 13.15,
+        "surprise": 0.49
+      }
+    },
+    {
+      "t": 15.12,
+      "emotions": {
+        "angry": 2.98,
+        "disgust": 0.03,
+        "fear": 24.2,
+        "happy": 0.01,
+        "neutral": 20.52,
+        "sad": 52.26,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 15.24,
+      "emotions": {
+        "angry": 3.12,
+        "disgust": 0.0,
+        "fear": 4.98,
+        "happy": 0.0,
+        "neutral": 72.18,
+        "sad": 19.71,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 15.36,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 9.86,
+        "happy": 0.0,
+        "neutral": 7.23,
+        "sad": 82.91,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 15.48,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 4.78,
+        "happy": 0.0,
+        "neutral": 91.38,
+        "sad": 3.84,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 15.6,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 0.54,
+        "happy": 0.0,
+        "neutral": 97.2,
+        "sad": 2.27,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 15.72,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 8.18,
+        "happy": 0.0,
+        "neutral": 39.47,
+        "sad": 52.35,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 15.84,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 1.91,
+        "happy": 0.0,
+        "neutral": 86.2,
+        "sad": 11.89,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 15.96,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 0.79,
+        "happy": 0.0,
+        "neutral": 22.15,
+        "sad": 77.05,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 16.08,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 0.19,
+        "happy": 0.0,
+        "neutral": 12.74,
+        "sad": 87.06,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 16.2,
+      "emotions": {
+        "angry": 0.91,
+        "disgust": 0.0,
+        "fear": 5.76,
+        "happy": 1.53,
+        "neutral": 82.83,
+        "sad": 8.96,
+        "surprise": 0.02
+      }
+    },
+    {
+      "t": 16.32,
+      "emotions": {
+        "angry": 0.11,
+        "disgust": 0.0,
+        "fear": 2.72,
+        "happy": 0.82,
+        "neutral": 93.09,
+        "sad": 3.25,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 16.44,
+      "emotions": {
+        "angry": 0.03,
+        "disgust": 0.0,
+        "fear": 0.89,
+        "happy": 0.09,
+        "neutral": 97.51,
+        "sad": 1.46,
+        "surprise": 0.02
+      }
+    },
+    {
+      "t": 16.56,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 0.8,
+        "happy": 1.43,
+        "neutral": 97.47,
+        "sad": 0.28,
+        "surprise": 0.02
+      }
+    },
+    {
+      "t": 16.68,
+      "emotions": {
+        "angry": 0.36,
+        "disgust": 0.0,
+        "fear": 7.15,
+        "happy": 4.62,
+        "neutral": 83.38,
+        "sad": 4.47,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 16.8,
+      "emotions": {
+        "angry": 1.88,
+        "disgust": 0.0,
+        "fear": 1.18,
+        "happy": 0.17,
+        "neutral": 91.15,
+        "sad": 5.62,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 16.92,
+      "emotions": {
+        "angry": 13.13,
+        "disgust": 0.0,
+        "fear": 3.48,
+        "happy": 0.02,
+        "neutral": 49.59,
+        "sad": 33.78,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 17.04,
+      "emotions": {
+        "angry": 24.87,
+        "disgust": 0.01,
+        "fear": 6.73,
+        "happy": 0.02,
+        "neutral": 29.15,
+        "sad": 39.22,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 17.16,
+      "emotions": {
+        "angry": 6.07,
+        "disgust": 0.0,
+        "fear": 0.84,
+        "happy": 0.0,
+        "neutral": 75.34,
+        "sad": 17.75,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 17.28,
+      "emotions": {
+        "angry": 1.13,
+        "disgust": 0.0,
+        "fear": 1.37,
+        "happy": 0.01,
+        "neutral": 81.31,
+        "sad": 16.17,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 17.4,
+      "emotions": {
+        "angry": 2.29,
+        "disgust": 0.0,
+        "fear": 2.24,
+        "happy": 0.05,
+        "neutral": 76.45,
+        "sad": 18.97,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 17.52,
+      "emotions": {
+        "angry": 6.13,
+        "disgust": 0.01,
+        "fear": 2.2,
+        "happy": 0.13,
+        "neutral": 59.72,
+        "sad": 31.81,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 17.64,
+      "emotions": {
+        "angry": 11.79,
+        "disgust": 0.01,
+        "fear": 2.21,
+        "happy": 0.08,
+        "neutral": 51.73,
+        "sad": 34.17,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 17.76,
+      "emotions": {
+        "angry": 2.1,
+        "disgust": 0.0,
+        "fear": 3.28,
+        "happy": 0.42,
+        "neutral": 81.72,
+        "sad": 12.4,
+        "surprise": 0.08
+      }
+    },
+    {
+      "t": 17.88,
+      "emotions": {
+        "angry": 0.19,
+        "disgust": 0.0,
+        "fear": 0.95,
+        "happy": 0.01,
+        "neutral": 93.89,
+        "sad": 4.95,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 18.0,
+      "emotions": {
+        "angry": 0.46,
+        "disgust": 0.0,
+        "fear": 1.77,
+        "happy": 0.04,
+        "neutral": 89.58,
+        "sad": 8.12,
+        "surprise": 0.03
+      }
+    },
+    {
+      "t": 18.12,
+      "emotions": {
+        "angry": 2.11,
+        "disgust": 0.01,
+        "fear": 1.67,
+        "happy": 2.3,
+        "neutral": 69.39,
+        "sad": 24.4,
+        "surprise": 0.13
+      }
+    },
+    {
+      "t": 18.24,
+      "emotions": {
+        "angry": 7.07,
+        "disgust": 0.0,
+        "fear": 12.2,
+        "happy": 0.03,
+        "neutral": 55.13,
+        "sad": 25.57,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 18.36,
+      "emotions": {
+        "angry": 10.09,
+        "disgust": 0.0,
+        "fear": 2.31,
+        "happy": 0.0,
+        "neutral": 32.1,
+        "sad": 55.5,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 18.48,
+      "emotions": {
+        "angry": 3.76,
+        "disgust": 0.0,
+        "fear": 4.1,
+        "happy": 0.01,
+        "neutral": 81.63,
+        "sad": 10.46,
+        "surprise": 0.05
+      }
+    },
+    {
+      "t": 18.6,
+      "emotions": {
+        "angry": 12.69,
+        "disgust": 0.0,
+        "fear": 5.67,
+        "happy": 0.0,
+        "neutral": 39.49,
+        "sad": 42.15,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 18.72,
+      "emotions": {
+        "angry": 46.9,
+        "disgust": 0.0,
+        "fear": 13.99,
+        "happy": 0.0,
+        "neutral": 29.94,
+        "sad": 9.07,
+        "surprise": 0.09
+      }
+    },
+    {
+      "t": 18.84,
+      "emotions": {
+        "angry": 7.41,
+        "disgust": 0.01,
+        "fear": 17.61,
+        "happy": 0.02,
+        "neutral": 17.84,
+        "sad": 13.23,
+        "surprise": 43.87
+      }
+    },
+    {
+      "t": 18.96,
+      "emotions": {
+        "angry": 39.51,
+        "disgust": 0.04,
+        "fear": 10.19,
+        "happy": 0.01,
+        "neutral": 44.0,
+        "sad": 5.58,
+        "surprise": 0.66
+      }
+    },
+    {
+      "t": 19.08,
+      "emotions": {
+        "angry": 64.39,
+        "disgust": 0.05,
+        "fear": 5.31,
+        "happy": 0.01,
+        "neutral": 21.35,
+        "sad": 8.85,
+        "surprise": 0.06
+      }
+    },
+    {
+      "t": 19.2,
+      "emotions": {
+        "angry": 53.0,
+        "disgust": 0.41,
+        "fear": 12.29,
+        "happy": 0.03,
+        "neutral": 24.64,
+        "sad": 9.55,
+        "surprise": 0.08
+      }
+    },
+    {
+      "t": 19.32,
+      "emotions": {
+        "angry": 66.21,
+        "disgust": 0.13,
+        "fear": 22.11,
+        "happy": 0.0,
+        "neutral": 5.38,
+        "sad": 5.3,
+        "surprise": 0.89
+      }
+    },
+    {
+      "t": 19.44,
+      "emotions": {
+        "angry": 8.65,
+        "disgust": 0.0,
+        "fear": 35.61,
+        "happy": 0.02,
+        "neutral": 54.27,
+        "sad": 0.82,
+        "surprise": 0.63
+      }
+    },
+    {
+      "t": 19.56,
+      "emotions": {
+        "angry": 4.92,
+        "disgust": 0.08,
+        "fear": 81.52,
+        "happy": 0.84,
+        "neutral": 10.3,
+        "sad": 2.22,
+        "surprise": 0.11
+      }
+    },
+    {
+      "t": 19.68,
+      "emotions": {
+        "angry": 3.92,
+        "disgust": 0.16,
+        "fear": 15.91,
+        "happy": 6.16,
+        "neutral": 62.14,
+        "sad": 11.33,
+        "surprise": 0.39
+      }
+    },
+    {
+      "t": 19.8,
+      "emotions": {
+        "angry": 1.67,
+        "disgust": 0.06,
+        "fear": 93.63,
+        "happy": 1.99,
+        "neutral": 1.75,
+        "sad": 0.25,
+        "surprise": 0.65
+      }
+    },
+    {
+      "t": 19.92,
+      "emotions": {
+        "angry": 4.22,
+        "disgust": 0.0,
+        "fear": 3.24,
+        "happy": 0.08,
+        "neutral": 69.73,
+        "sad": 22.71,
+        "surprise": 0.02
+      }
+    },
+    {
+      "t": 20.04,
+      "emotions": {
+        "angry": 0.14,
+        "disgust": 0.0,
+        "fear": 33.49,
+        "happy": 0.2,
+        "neutral": 41.11,
+        "sad": 23.15,
+        "surprise": 1.91
+      }
+    },
+    {
+      "t": 20.16,
+      "emotions": {
+        "angry": 39.87,
+        "disgust": 0.05,
+        "fear": 6.0,
+        "happy": 0.15,
+        "neutral": 38.11,
+        "sad": 15.71,
+        "surprise": 0.1
+      }
+    },
+    {
+      "t": 20.28,
+      "emotions": {
+        "angry": 29.84,
+        "disgust": 0.09,
+        "fear": 28.6,
+        "happy": 0.21,
+        "neutral": 36.76,
+        "sad": 4.08,
+        "surprise": 0.42
+      }
+    },
+    {
+      "t": 20.4,
+      "emotions": {
+        "angry": 4.62,
+        "disgust": 0.0,
+        "fear": 25.87,
+        "happy": 0.19,
+        "neutral": 63.8,
+        "sad": 5.31,
+        "surprise": 0.22
+      }
+    },
+    {
+      "t": 20.52,
+      "emotions": {
+        "angry": 0.4,
+        "disgust": 0.0,
+        "fear": 18.04,
+        "happy": 16.18,
+        "neutral": 62.49,
+        "sad": 1.05,
+        "surprise": 1.83
+      }
+    },
+    {
+      "t": 20.64,
+      "emotions": {
+        "angry": 0.88,
+        "disgust": 0.0,
+        "fear": 24.01,
+        "happy": 29.2,
+        "neutral": 32.88,
+        "sad": 2.33,
+        "surprise": 10.71
+      }
+    },
+    {
+      "t": 20.76,
+      "emotions": {
+        "angry": 0.06,
+        "disgust": 0.0,
+        "fear": 0.52,
+        "happy": 1.25,
+        "neutral": 96.16,
+        "sad": 1.99,
+        "surprise": 0.02
+      }
+    },
+    {
+      "t": 20.88,
+      "emotions": {
+        "angry": 0.03,
+        "disgust": 0.0,
+        "fear": 3.73,
+        "happy": 7.32,
+        "neutral": 87.94,
+        "sad": 0.84,
+        "surprise": 0.13
+      }
+    },
+    {
+      "t": 21.0,
+      "emotions": {
+        "angry": 0.01,
+        "disgust": 0.0,
+        "fear": 2.27,
+        "happy": 24.21,
+        "neutral": 72.99,
+        "sad": 0.33,
+        "surprise": 0.19
+      }
+    },
+    {
+      "t": 21.12,
+      "emotions": {
+        "angry": 0.0,
+        "disgust": 0.0,
+        "fear": 9.3,
+        "happy": 10.34,
+        "neutral": 64.39,
+        "sad": 2.25,
+        "surprise": 13.71
+      }
+    },
+    {
+      "t": 21.24,
+      "emotions": {
+        "angry": 0.65,
+        "disgust": 0.0,
+        "fear": 61.51,
+        "happy": 0.0,
+        "neutral": 0.47,
+        "sad": 37.37,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 21.36,
+      "emotions": {
+        "angry": 0.03,
+        "disgust": 0.0,
+        "fear": 3.41,
+        "happy": 0.56,
+        "neutral": 59.57,
+        "sad": 2.01,
+        "surprise": 34.41
+      }
+    },
+    {
+      "t": 21.48,
+      "emotions": {
+        "angry": 1.43,
+        "disgust": 0.0,
+        "fear": 19.63,
+        "happy": 0.01,
+        "neutral": 50.98,
+        "sad": 27.95,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 21.6,
+      "emotions": {
+        "angry": 0.69,
+        "disgust": 0.0,
+        "fear": 31.18,
+        "happy": 0.05,
+        "neutral": 59.79,
+        "sad": 8.25,
+        "surprise": 0.04
+      }
+    },
+    {
+      "t": 21.72,
+      "emotions": {
+        "angry": 0.81,
+        "disgust": 0.0,
+        "fear": 22.3,
+        "happy": 0.0,
+        "neutral": 65.12,
+        "sad": 11.76,
+        "surprise": 0.01
+      }
+    },
+    {
+      "t": 21.84,
+      "emotions": {
+        "angry": 0.54,
+        "disgust": 0.0,
+        "fear": 18.07,
+        "happy": 0.22,
+        "neutral": 71.42,
+        "sad": 9.73,
+        "surprise": 0.02
+      }
+    },
+    {
+      "t": 21.96,
+      "emotions": {
+        "angry": 0.23,
+        "disgust": 0.0,
+        "fear": 0.39,
+        "happy": 0.15,
+        "neutral": 77.71,
+        "sad": 21.51,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 22.08,
+      "emotions": {
+        "angry": 0.43,
+        "disgust": 0.0,
+        "fear": 0.26,
+        "happy": 0.62,
+        "neutral": 91.19,
+        "sad": 7.5,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 22.2,
+      "emotions": {
+        "angry": 0.23,
+        "disgust": 0.0,
+        "fear": 8.99,
+        "happy": 0.1,
+        "neutral": 53.57,
+        "sad": 10.91,
+        "surprise": 26.19
+      }
+    },
+    {
+      "t": 22.32,
+      "emotions": {
+        "angry": 0.18,
+        "disgust": 0.0,
+        "fear": 2.05,
+        "happy": 0.12,
+        "neutral": 57.03,
+        "sad": 36.56,
+        "surprise": 4.05
+      }
+    },
+    {
+      "t": 22.44,
+      "emotions": {
+        "angry": 0.08,
+        "disgust": 0.0,
+        "fear": 14.66,
+        "happy": 2.16,
+        "neutral": 52.6,
+        "sad": 11.91,
+        "surprise": 18.58
+      }
+    },
+    {
+      "t": 22.56,
+      "emotions": {
+        "angry": 0.23,
+        "disgust": 0.0,
+        "fear": 0.42,
+        "happy": 0.06,
+        "neutral": 72.4,
+        "sad": 26.89,
+        "surprise": 0.0
+      }
+    },
+    {
+      "t": 22.68,
+      "emotions": {
+        "angry": 2.72,
+        "disgust": 0.0,
+        "fear": 2.0,
+        "happy": 0.0,
+        "neutral": 66.24,
+        "sad": 29.03,
+        "surprise": 0.0
+      }
+    }
+  ]
+}
